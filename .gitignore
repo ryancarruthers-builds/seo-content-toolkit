@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# saved third-party pages stay local: only derived numbers are committed
+**/pages/

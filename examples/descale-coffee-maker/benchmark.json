@@ -1,0 +1,1493 @@
+{
+ "keyword": "how to descale a coffee maker",
+ "pages": [
+  {
+   "file": "02-firedeptcoffee-com-blogs-news-how-to-descale-your-coffee-mac.html",
+   "url": "https://www.firedeptcoffee.com/blogs/news/how-to-descale-your-coffee-machine",
+   "title": "How to Descale a Coffee Maker - Fire Department Coffee",
+   "word_count": 1369,
+   "important_mentions": 270,
+   "schema": [
+    "Article",
+    "Organization"
+   ],
+   "elements": {
+    "lists": 6,
+    "list_items": 22,
+    "images": 6,
+    "faq_questions": 5
+   },
+   "h2_count": 6
+  },
+  {
+   "file": "03-beanbox-com-blog-how-to-clean-and-descale-your-coffee-maker.html",
+   "url": "https://beanbox.com/blog/how-to-clean-and-descale-your-coffee-maker",
+   "title": "How to Clean and Descale a Coffee Maker (Vinegar & More) | Bean Box\u00ae",
+   "word_count": 1921,
+   "important_mentions": 410,
+   "schema": [
+    "BlogPosting",
+    "BreadcrumbList",
+    "FAQPage",
+    "HowTo",
+    "Person"
+   ],
+   "elements": {
+    "images": 5,
+    "lists": 8,
+    "list_items": 30,
+    "faq_questions": 13
+   },
+   "h2_count": 16
+  },
+  {
+   "file": "05-thekitchn.md",
+   "url": "https://www.thekitchn.com/how-to-clean-a-coffee-maker-cleaning-lessons-from-the-kitchn-200908",
+   "title": "How to Clean Your Coffee Maker with Vinegar (Photos & Instructions) | The Kitchn",
+   "word_count": 1486,
+   "important_mentions": 391,
+   "schema": [
+    "Article",
+    "BreadcrumbList",
+    "CollectionPage",
+    "ImageObject",
+    "ListItem",
+    "NewsMediaOrganization",
+    "Person",
+    "PostalAddress",
+    "WebPage"
+   ],
+   "elements": {
+    "images": 24,
+    "videos": 0,
+    "list_items": 15,
+    "lists": 5,
+    "tables": 0,
+    "faq_questions": 4
+   },
+   "h2_count": 7
+  },
+  {
+   "file": "06-seriouseats-com-how-to-descale-clean-coffee-maker-6743240.html",
+   "url": "https://www.seriouseats.com/how-to-descale-clean-coffee-maker-6743240",
+   "title": "How to Descale and Clean a Coffee Maker",
+   "word_count": 2239,
+   "important_mentions": 395,
+   "schema": [
+    "NewsArticle"
+   ],
+   "elements": {
+    "images": 10,
+    "lists": 1,
+    "list_items": 2,
+    "faq_questions": 9
+   },
+   "h2_count": 10
+  }
+ ],
+ "word_count": {
+  "target": 1703,
+  "p25": 1456,
+  "p75": 2000,
+  "min": 1369,
+  "max": 2239
+ },
+ "important_mentions": {
+  "mean": 366,
+  "sd": 56,
+  "p25": 361,
+  "p75": 399
+ },
+ "h2_median": 8.5,
+ "elements": {
+  "faq_questions": {
+   "share": 1.0,
+   "median": 7.0
+  },
+  "images": {
+   "share": 1.0,
+   "median": 8.0
+  },
+  "list_items": {
+   "share": 1.0,
+   "median": 18.5
+  },
+  "lists": {
+   "share": 1.0,
+   "median": 5.5
+  },
+  "tables": {
+   "share": 0.0,
+   "median": 0.0
+  },
+  "videos": {
+   "share": 0.0,
+   "median": 0.0
+  }
+ },
+ "schema": {
+  "Article": 0.5,
+  "BreadcrumbList": 0.5,
+  "Person": 0.5,
+  "Organization": 0.25,
+  "BlogPosting": 0.25,
+  "FAQPage": 0.25,
+  "HowTo": 0.25,
+  "ImageObject": 0.25,
+  "PostalAddress": 0.25,
+  "WebPage": 0.25,
+  "ListItem": 0.25,
+  "NewsMediaOrganization": 0.25,
+  "CollectionPage": 0.25,
+  "NewsArticle": 0.25
+ },
+ "keyword_placement": {
+  "title": {
+   "exact": 0.25,
+   "partial": 0.5,
+   "missing": 0.25
+  },
+  "h1": {
+   "missing": 0.5,
+   "partial": 0.5
+  },
+  "first_100_words": {
+   "partial": 0.75,
+   "missing": 0.25
+  },
+  "url": {
+   "missing": 0.5,
+   "partial": 0.5
+  }
+ },
+ "author_share": 1.0,
+ "dated_share": 1.0,
+ "terms": [
+  {
+   "term": "coffee",
+   "pages": 4,
+   "share": 1.0,
+   "min": 32,
+   "max": 57,
+   "avg": 45.1,
+   "in_headings": 4,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "water",
+   "pages": 4,
+   "share": 1.0,
+   "min": 17,
+   "max": 29,
+   "avg": 21.1,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "machine",
+   "pages": 4,
+   "share": 1.0,
+   "min": 9,
+   "max": 15,
+   "avg": 11.9,
+   "in_headings": 3,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "coffee maker",
+   "pages": 4,
+   "share": 1.0,
+   "min": 7,
+   "max": 16,
+   "avg": 11.3,
+   "in_headings": 4,
+   "words": 2,
+   "tier": "core"
+  },
+  {
+   "term": "cleaning",
+   "pages": 4,
+   "share": 1.0,
+   "min": 5,
+   "max": 13,
+   "avg": 10.3,
+   "in_headings": 4,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "vinegar",
+   "pages": 4,
+   "share": 1.0,
+   "min": 3,
+   "max": 18,
+   "avg": 9.9,
+   "in_headings": 3,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "clean",
+   "pages": 4,
+   "share": 1.0,
+   "min": 10,
+   "max": 13,
+   "avg": 9.8,
+   "in_headings": 4,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "descale",
+   "pages": 4,
+   "share": 1.0,
+   "min": 4,
+   "max": 10,
+   "avg": 7.8,
+   "in_headings": 3,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "descaling",
+   "pages": 4,
+   "share": 1.0,
+   "min": 6,
+   "max": 10,
+   "avg": 7.7,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "brew",
+   "pages": 4,
+   "share": 1.0,
+   "min": 4,
+   "max": 9,
+   "avg": 6.6,
+   "in_headings": 3,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "solution",
+   "pages": 4,
+   "share": 1.0,
+   "min": 3,
+   "max": 10,
+   "avg": 6.5,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "run",
+   "pages": 4,
+   "share": 1.0,
+   "min": 5,
+   "max": 8,
+   "avg": 6.3,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "best",
+   "pages": 4,
+   "share": 1.0,
+   "min": 2,
+   "max": 7,
+   "avg": 5.0,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "time",
+   "pages": 4,
+   "share": 1.0,
+   "min": 3,
+   "max": 6,
+   "avg": 4.2,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "hard",
+   "pages": 4,
+   "share": 1.0,
+   "min": 3,
+   "max": 5,
+   "avg": 4.1,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "carafe",
+   "pages": 3,
+   "share": 0.75,
+   "min": 3,
+   "max": 11,
+   "avg": 6.8,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "cycle",
+   "pages": 3,
+   "share": 0.75,
+   "min": 3,
+   "max": 9,
+   "avg": 6.3,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "buildup",
+   "pages": 4,
+   "share": 1.0,
+   "min": 2,
+   "max": 5,
+   "avg": 3.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "first",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 5,
+   "avg": 3.3,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "hot",
+   "pages": 4,
+   "share": 1.0,
+   "min": 3,
+   "max": 4,
+   "avg": 3.1,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "rinse",
+   "pages": 3,
+   "share": 0.75,
+   "min": 3,
+   "max": 8,
+   "avg": 5.3,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "oils",
+   "pages": 3,
+   "share": 0.75,
+   "min": 2,
+   "max": 9,
+   "avg": 5.2,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "white",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 5,
+   "avg": 2.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "parts",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 5,
+   "avg": 2.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "taste",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 4,
+   "avg": 2.8,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "fresh",
+   "pages": 4,
+   "share": 1.0,
+   "min": 2,
+   "max": 4,
+   "avg": 2.7,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "build",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 4,
+   "avg": 2.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "brewing",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 3,
+   "avg": 2.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "wipe",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 3,
+   "avg": 2.4,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "fill",
+   "pages": 4,
+   "share": 1.0,
+   "min": 2,
+   "max": 3,
+   "avg": 2.1,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "two",
+   "pages": 3,
+   "share": 0.75,
+   "min": 3,
+   "max": 5,
+   "avg": 3.3,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "easy",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 6,
+   "avg": 3.2,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "filter",
+   "pages": 3,
+   "share": 0.75,
+   "min": 2,
+   "max": 5,
+   "avg": 3.2,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "cup",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 5,
+   "avg": 3.1,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "instructions",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 3,
+   "avg": 1.8,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "coffee oils",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 5,
+   "avg": 2.9,
+   "in_headings": 0,
+   "words": 2,
+   "tier": "core"
+  },
+  {
+   "term": "turn",
+   "pages": 3,
+   "share": 0.75,
+   "min": 2,
+   "max": 4,
+   "avg": 2.7,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "better",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 2,
+   "avg": 1.6,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "reservoir",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 4,
+   "avg": 2.5,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "limescale",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 4,
+   "avg": 2.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "coffee makers",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 4,
+   "avg": 2.4,
+   "in_headings": 0,
+   "words": 2,
+   "tier": "core"
+  },
+  {
+   "term": "espresso",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 4,
+   "avg": 2.4,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "pour",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 4,
+   "avg": 2.4,
+   "in_headings": 3,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "morning",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 2,
+   "avg": 1.5,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "part",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 2.3,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "help",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 2,
+   "avg": 1.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "everything",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 2.1,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "warm",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 2.0,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "white vinegar",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.8,
+   "in_headings": 0,
+   "words": 2,
+   "tier": "core"
+  },
+  {
+   "term": "kitchen",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.8,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "core"
+  },
+  {
+   "term": "empty",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.8,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "recommend",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "home",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "commercial",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "mineral",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "hard water",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 0,
+   "words": 2,
+   "tier": "supporting"
+  },
+  {
+   "term": "times",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "repeat",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "brewer",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 6,
+   "avg": 3.2,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "months",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "descale a coffee",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 3,
+   "words": 3,
+   "tier": "supporting"
+  },
+  {
+   "term": "rid",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "fresh water",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 1,
+   "words": 2,
+   "tier": "supporting"
+  },
+  {
+   "term": "pot",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "rancid",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "inside",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "little",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.6,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "credit",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 5,
+   "avg": 3.1,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "calcium",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "top",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "brews",
+   "pages": 4,
+   "share": 1.0,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "cycles",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.5,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "machines",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.5,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "enough",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.5,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "glass",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.5,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "never",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "simple",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 3,
+   "avg": 1.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "grounds",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 5,
+   "avg": 2.7,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "discard",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.3,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "month",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.3,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "check",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.3,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "quick",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.3,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "sponge",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.3,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "stains",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.3,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "buy",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.3,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "skip",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.2,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "people",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.2,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "day",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.1,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "read",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.1,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "bitter",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.1,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "clear",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.1,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "cleaner",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.1,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "specialty coffee",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.1,
+   "in_headings": 0,
+   "words": 2,
+   "tier": "supporting"
+  },
+  {
+   "term": "light",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 2.0,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "add",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "tap",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "coffee at home",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 1,
+   "words": 3,
+   "tier": "supporting"
+  },
+  {
+   "term": "easiest",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "daily",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 1.0,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "community",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 4,
+   "avg": 1.8,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "oil",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 4,
+   "avg": 1.8,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "descaler",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "remove",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "according",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 1.7,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "instead",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "properly",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "guide",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.9,
+   "in_headings": 2,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "including",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "stale",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "deeper",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "extra",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.9,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "clean your coffee",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 4,
+   "avg": 1.6,
+   "in_headings": 2,
+   "words": 3,
+   "tier": "supporting"
+  },
+  {
+   "term": "half",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 1.5,
+   "in_headings": 1,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "espresso machine",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 1.5,
+   "in_headings": 2,
+   "words": 2,
+   "tier": "supporting"
+  },
+  {
+   "term": "manufacturers",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.8,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "power",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.8,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "trick",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.8,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "getting",
+   "pages": 3,
+   "share": 0.75,
+   "min": 1,
+   "max": 2,
+   "avg": 0.8,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "forget",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 1.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  },
+  {
+   "term": "old",
+   "pages": 2,
+   "share": 0.5,
+   "min": 1,
+   "max": 3,
+   "avg": 1.4,
+   "in_headings": 0,
+   "words": 1,
+   "tier": "supporting"
+  }
+ ],
+ "page_type": "how-to guide",
+ "method": {
+  "min_share": 0.4,
+  "max_terms": 120,
+  "scaled_to_words": 1703
+ }
+}

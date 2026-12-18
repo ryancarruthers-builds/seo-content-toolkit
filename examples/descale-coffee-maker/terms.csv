@@ -1,0 +1,121 @@
+term,tier,min,max,avg,pages,share,in_headings
+coffee,core,32,57,45.1,4,1.0,4
+water,core,17,29,21.1,4,1.0,2
+machine,core,9,15,11.9,4,1.0,3
+coffee maker,core,7,16,11.3,4,1.0,4
+cleaning,core,5,13,10.3,4,1.0,4
+vinegar,core,3,18,9.9,4,1.0,3
+clean,core,10,13,9.8,4,1.0,4
+descale,core,4,10,7.8,4,1.0,3
+descaling,core,6,10,7.7,4,1.0,2
+brew,core,4,9,6.6,4,1.0,3
+solution,core,3,10,6.5,4,1.0,2
+run,core,5,8,6.3,4,1.0,2
+best,core,2,7,5.0,4,1.0,1
+time,core,3,6,4.2,4,1.0,0
+hard,core,3,5,4.1,4,1.0,1
+carafe,core,3,11,6.8,3,0.75,2
+cycle,core,3,9,6.3,3,0.75,2
+buildup,core,2,5,3.4,4,1.0,0
+first,core,1,5,3.3,4,1.0,1
+hot,core,3,4,3.1,4,1.0,2
+rinse,core,3,8,5.3,3,0.75,2
+oils,core,2,9,5.2,3,0.75,0
+white,core,1,5,2.9,4,1.0,0
+parts,core,1,5,2.9,4,1.0,0
+taste,core,1,4,2.8,4,1.0,0
+fresh,core,2,4,2.7,4,1.0,1
+build,core,1,4,2.4,4,1.0,0
+brewing,core,1,3,2.4,4,1.0,0
+wipe,core,1,3,2.4,4,1.0,1
+fill,core,2,3,2.1,4,1.0,1
+two,core,3,5,3.3,3,0.75,0
+easy,core,1,6,3.2,3,0.75,0
+filter,core,2,5,3.2,3,0.75,1
+cup,core,1,5,3.1,3,0.75,1
+instructions,core,1,3,1.8,4,1.0,1
+coffee oils,core,1,5,2.9,3,0.75,0
+turn,core,2,4,2.7,3,0.75,0
+better,core,1,2,1.6,4,1.0,1
+reservoir,core,1,4,2.5,3,0.75,1
+limescale,core,1,4,2.4,3,0.75,0
+coffee makers,core,1,4,2.4,3,0.75,0
+espresso,core,1,4,2.4,3,0.75,2
+pour,core,1,4,2.4,3,0.75,3
+morning,core,1,2,1.5,4,1.0,0
+part,core,1,3,2.3,3,0.75,2
+help,core,1,2,1.4,4,1.0,0
+everything,core,1,3,2.1,3,0.75,0
+warm,core,1,3,2.0,3,0.75,1
+white vinegar,core,1,3,1.8,3,0.75,0
+kitchen,core,1,3,1.8,3,0.75,0
+empty,supporting,1,3,1.8,3,0.75,2
+recommend,supporting,1,3,1.7,3,0.75,0
+home,supporting,1,3,1.7,3,0.75,1
+commercial,supporting,1,3,1.7,3,0.75,2
+mineral,supporting,1,3,1.7,3,0.75,0
+hard water,supporting,1,3,1.7,3,0.75,0
+times,supporting,1,3,1.7,3,0.75,0
+repeat,supporting,1,3,1.7,3,0.75,1
+brewer,supporting,1,6,3.2,2,0.5,1
+months,supporting,1,3,1.6,3,0.75,0
+descale a coffee,supporting,1,3,1.6,3,0.75,3
+rid,supporting,1,3,1.6,3,0.75,0
+fresh water,supporting,1,3,1.6,3,0.75,1
+pot,supporting,1,3,1.6,3,0.75,1
+rancid,supporting,1,3,1.6,3,0.75,0
+inside,supporting,1,3,1.6,3,0.75,0
+little,supporting,1,3,1.6,3,0.75,0
+credit,supporting,1,5,3.1,2,0.5,0
+calcium,supporting,1,2,1.0,4,1.0,0
+top,supporting,1,2,1.0,4,1.0,0
+brews,supporting,1,2,1.0,4,1.0,1
+cycles,supporting,1,3,1.5,3,0.75,0
+machines,supporting,1,3,1.5,3,0.75,0
+enough,supporting,1,3,1.5,3,0.75,0
+glass,supporting,1,3,1.5,3,0.75,0
+never,supporting,1,2,1.4,3,0.75,0
+simple,supporting,1,3,1.4,3,0.75,0
+grounds,supporting,1,5,2.7,2,0.5,1
+discard,supporting,1,2,1.3,3,0.75,1
+month,supporting,1,2,1.3,3,0.75,0
+check,supporting,1,2,1.3,3,0.75,1
+quick,supporting,1,2,1.3,3,0.75,0
+sponge,supporting,1,2,1.3,3,0.75,0
+stains,supporting,1,2,1.3,3,0.75,0
+buy,supporting,1,2,1.3,3,0.75,2
+skip,supporting,1,2,1.2,3,0.75,0
+people,supporting,1,2,1.2,3,0.75,1
+day,supporting,1,2,1.1,3,0.75,0
+read,supporting,1,2,1.1,3,0.75,1
+bitter,supporting,1,2,1.1,3,0.75,0
+clear,supporting,1,2,1.1,3,0.75,0
+cleaner,supporting,1,2,1.1,3,0.75,0
+specialty coffee,supporting,1,2,1.1,3,0.75,0
+light,supporting,1,3,2.0,2,0.5,0
+add,supporting,1,2,1.0,3,0.75,0
+tap,supporting,1,2,1.0,3,0.75,0
+coffee at home,supporting,1,2,1.0,3,0.75,1
+easiest,supporting,1,2,1.0,3,0.75,0
+daily,supporting,1,2,1.0,3,0.75,1
+community,supporting,1,4,1.8,2,0.5,2
+oil,supporting,1,4,1.8,2,0.5,0
+descaler,supporting,1,3,1.7,2,0.5,2
+remove,supporting,1,3,1.7,2,0.5,0
+according,supporting,1,3,1.7,2,0.5,1
+instead,supporting,1,2,0.9,3,0.75,0
+properly,supporting,1,2,0.9,3,0.75,0
+guide,supporting,1,2,0.9,3,0.75,2
+including,supporting,1,2,0.9,3,0.75,0
+stale,supporting,1,2,0.9,3,0.75,0
+deeper,supporting,1,2,0.9,3,0.75,0
+extra,supporting,1,2,0.9,3,0.75,0
+clean your coffee,supporting,1,4,1.6,2,0.5,2
+half,supporting,1,3,1.5,2,0.5,1
+espresso machine,supporting,1,3,1.5,2,0.5,2
+manufacturers,supporting,1,2,0.8,3,0.75,0
+power,supporting,1,2,0.8,3,0.75,0
+trick,supporting,1,2,0.8,3,0.75,0
+getting,supporting,1,2,0.8,3,0.75,0
+forget,supporting,1,3,1.4,2,0.5,0
+old,supporting,1,3,1.4,2,0.5,0

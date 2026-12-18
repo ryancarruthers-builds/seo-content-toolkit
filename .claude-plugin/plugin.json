@@ -1,0 +1,8 @@
+{
+  "name": "seo-content-toolkit",
+  "version": "0.1.0",
+  "description": "Benchmark what ranks for a keyword, write and audit pages to measured on-page targets (terms, length, structure, schema, trust signals), and turn keyword lists into page plans.",
+  "author": {"name": "Ryan Carruthers"},
+  "license": "MIT",
+  "keywords": ["seo", "on-page", "content", "serp", "keyword-research", "ai-content"]
+}

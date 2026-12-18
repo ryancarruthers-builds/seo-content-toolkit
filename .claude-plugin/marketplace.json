@@ -1,0 +1,7 @@
+{
+  "name": "seo-content-toolkit",
+  "owner": {"name": "Ryan Carruthers"},
+  "plugins": [
+    {"name": "seo-content-toolkit", "source": "./", "description": "On-page SEO skills that write the rules into the prompt."}
+  ]
+}
