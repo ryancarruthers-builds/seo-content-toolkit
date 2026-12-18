@@ -48,6 +48,8 @@ Fix in this order: title and H1, length, core terms under range, over-used terms
 - JSON-LD for the schema types the benchmark showed (Article or BlogPosting, plus HowTo, FAQPage, BreadcrumbList as relevant), filled only with facts that are on the page;
 - the last audit summary: score, word count, core terms covered and anything left open, including every `[ADD]` marker the user still needs to fill.
 
+Then offer `internal-linking`, which adds the outbound links and proposes the existing pages that should link to the new one.
+
 ## Brief mode
 
 When the user wants a brief for a human writer, stop after step 2 and hand over: the keyword and page type, title and H1, the H2 outline with a target length for each section, required elements, core terms with ranges (top 30), supporting terms, schema, the trust signals to include, and the first-hand material to gather. Tell the writer to run the audit before handing in.

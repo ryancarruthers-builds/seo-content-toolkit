@@ -1,8 +1,8 @@
 {
   "name": "seo-content-toolkit",
-  "version": "0.1.0",
-  "description": "Benchmark what ranks for a keyword, write and audit pages to measured on-page targets (terms, length, structure, schema, trust signals), and turn keyword lists into page plans.",
+  "version": "0.2.0",
+  "description": "Benchmark what ranks for a keyword, write and audit pages to measured on-page targets (terms, length, structure, schema, trust signals), turn keyword lists into page plans, plan internal links in both directions, and qualify and place backlinks from link exchanges.",
   "author": {"name": "Ryan Carruthers"},
   "license": "MIT",
-  "keywords": ["seo", "on-page", "content", "serp", "keyword-research", "ai-content"]
+  "keywords": ["seo", "on-page", "content", "serp", "keyword-research", "ai-content", "internal-linking", "link-building", "backlinks"]
 }

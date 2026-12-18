@@ -18,6 +18,15 @@ AI makes content cheap, but AI drafts out of the box are short and missing the t
   write to the         score an existing page, or triage a whole site into
   targets, audit,      keep / fix / rewrite / merge / noindex
   revise to 80+
+     │
+     ▼
+  internal-linking           links out to your priority pages, and finds the
+                             existing pages that should link in
+
+  backlink-partner-qualifier → backlink-placement-finder
+  filter link-exchange         pick the target page, find 3 spots on the
+  requests to the ones         partner's blog, draft each request as a
+  worth a link                 text-fragment link or a minimal edit
 ```
 
 ## The skills
@@ -28,6 +37,9 @@ AI makes content cheap, but AI drafts out of the box are short and missing the t
 | [serp-benchmark](skills/serp-benchmark) | Picks the right ranking pages (dominant page type; no forums, videos or pages ranking for other reasons) and measures them: target word count, important terms with a range of uses each, keyword placement, H2 count, elements, schema, bylines. | "Write about 1,500 words and include the keyword a few times" |
 | [seo-content-writer](skills/seo-content-writer) | Outlines from the benchmark, drafts in the user's voice, marks where first-hand experience is needed instead of inventing it, then loops: audit with the script, revise, until the draft scores 80+ with no over-use. Also writes briefs for human writers. | Publishing the first AI draft |
 | [on-page-audit](skills/on-page-audit) | Scores a live page against its benchmark and lists fixes in priority order, or triages a whole site after an update. | Guessing why a page doesn't rank |
+| [internal-linking](skills/internal-linking) | Plans links in both directions. Outbound goes from an allowlist of priority pages, with a budget, anchor rules and cluster logic. Inbound comes from a script that reads your sitemap and finds pages that mention the topic but don't link yet. A linter catches duplicates, forbidden targets, generic anchors and dead or redirecting URLs. | Adding links out of a new page and none into it |
+| [backlink-partner-qualifier](skills/backlink-partner-qualifier) | Checks domain rating, global traffic, target-market share, spam score and fit against your own rules file, and checks Ahrefs and DataForSEO for links the partner already gives you. Returns Qualified / Borderline / Unqualified with the reason. | Reading every swap request and eyeballing the DR |
+| [backlink-placement-finder](skills/backlink-placement-finder) | For a qualified partner: picks your best-fit target page, maps their blog without crawling it, checks candidates against both sides' rules, and drafts up to 3 ready-to-send requests (a `#:~:text=` link, or a before/after edit). | "Could you link to us somewhere?" |
 
 [`SEO-RULES.md`](SEO-RULES.md) holds the same rules as a drop-in block for a `CLAUDE.md`, a custom GPT or any writing prompt.
 
@@ -36,6 +48,7 @@ AI makes content cheap, but AI drafts out of the box are short and missing the t
 - **Scripts count, models write.** [`seo_math.py`](skills/serp-benchmark/scripts/seo_math.py) does all the measuring, in Python with the standard library only. A model can't count term frequencies across six pages reliably. It can write good sentences once it knows the targets.
 - **The judgement lives in the skill.** Which ranking pages count as the benchmark is the step that makes or breaks the numbers, so [`choosing-pages.md`](skills/serp-benchmark/references/choosing-pages.md) spells it out.
 - **Works with any data source.** SERPs can come from DataForSEO, Ahrefs, Semrush, SerpApi, a search tool or a pasted list. Pages can come from the built-in fetcher (honest user agent), any scraper's JSON output (`import`), or saved HTML or markdown.
+- **Policy lives in a file you own.** The backlink skills read `seo/link-rules.md` (copied from [a template](skills/backlink-partner-qualifier/references/link-rules-template.md)) on every run, so a threshold change never means editing a skill. Trackers are plain CSV unless you point them at Notion, a sheet or Airtable.
 - **Never fakes experience.** First-hand experience is the one trust signal a model can't produce honestly, so the writer leaves `[ADD: …]` markers for the person to fill.
 
 ## Example
@@ -61,7 +74,7 @@ python3 -I ../../skills/serp-benchmark/scripts/seo_math.py audit benchmark.json 
 /plugin install seo-content-toolkit@seo-content-toolkit
 ```
 
-Or copy the `skills/` folders into `~/.claude/skills/`. Keep `serp-benchmark` alongside the others, because they use its script.
+Or copy the `skills/` folders into `~/.claude/skills/`. Keep `serp-benchmark` alongside the others, because they use its script. The two backlink skills also share a folder of references, so copy them together.
 
 ## Credit and caveats
 

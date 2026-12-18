@@ -25,8 +25,13 @@ Paste this into a `CLAUDE.md`, a project's custom instructions, or the top of an
 13. **Show first-hand experience:** what was tested, measured, tried or seen. Never invent it. If you don't have it, ask the person for it.
 14. **Use specific numbers and cite two or more sources for them.**
 
+## Links
+
+15. **Link out to your own pages where it helps the reader:** about one internal link per 150–250 words, to pages that exist, with anchors that describe the page they point to. Never "click here".
+16. **Link in from your existing pages.** A new page needs links from related pages that already have authority. This is the internal signal that helps the page itself rank, and most linking passes skip it.
+
 ## Before publishing
 
-15. **Add schema that matches the page** (Article or BlogPosting, plus HowTo, FAQPage, Product or BreadcrumbList when the ranking pages use them). It helps with indexing and rich results. On its own it doesn't lift rankings.
-16. **Audit against the benchmark and fix the gaps.** Ship at a score of 80 or more, with no term over-used and total term mentions out of the danger zone (more than one standard deviation below the ranking pages).
-17. **Thin pages can drag a whole site down.** A page far below the benchmark is a liability, not a placeholder. Fix it, merge it or noindex it.
+17. **Add schema that matches the page** (Article or BlogPosting, plus HowTo, FAQPage, Product or BreadcrumbList when the ranking pages use them). It helps with indexing and rich results. On its own it doesn't lift rankings.
+18. **Audit against the benchmark and fix the gaps.** Ship at a score of 80 or more, with no term over-used and total term mentions out of the danger zone (more than one standard deviation below the ranking pages).
+19. **Thin pages can drag a whole site down.** A page far below the benchmark is a liability, not a placeholder. Fix it, merge it or noindex it.
